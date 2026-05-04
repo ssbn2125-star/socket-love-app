@@ -9,7 +9,7 @@ const floatingHeartsEl = document.getElementById('floatingHearts');
 
 const urlParams = new URLSearchParams(window.location.search);
 const room = urlParams.get('room') || 'love';
-const name = urlParams.get('name') || 'You';
+const name = urlParams.get('name') || 'suraj';
 const partnerName = urlParams.get('partnerName') || 'Your Love';
 
 roomLabelEl.textContent = `💑 ${room}`;

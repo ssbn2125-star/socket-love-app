@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Love Socket</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header>
+        <h1>💕 Love Socket</h1>
+        <p>Real-time love messages for you and your special someone</p>
+      </header>
+
+      <section class="card">
+        <div class="status-row">
+          <div class="status-indicator">
+            <span id="statusDot" class="dot"></span>
+            <span id="status">Connecting...</span>
+          </div>
+          <span id="roomLabel" class="room-badge"></span>
+        </div>
+
+        <div class="message-buttons">
+          <button id="missButton" class="btn-primary" data-message="I miss you">💌 I miss you</button>
+          <button id="loveButton" class="btn-secondary" data-message="I love you">❤️ I love you</button>
+          <button id="thinkingButton" class="btn-secondary" data-message="Thinking of you">🌟 Thinking of you</button>
+          <button id="hugButton" class="btn-secondary" data-message="Sending you a hug">🤗 Sending a hug</button>
+          <button id="kissButton" class="btn-secondary" data-message="Sending kisses">😘 Sending kisses</button>
+          <button id="dreamButton" class="btn-secondary" data-message="Sweet dreams">✨ Sweet dreams</button>
+        </div>
+
+        <div id="messageHistory" class="message-history"></div>
+
+        <div id="alerts" class="alerts"></div>
+
+        <div class="info">
+          <p>📱 Share this link with your partner:</p>
+          <div class="copy-container">
+            <pre id="shareLink" class="share-link"></pre>
+            <button id="copyButton" class="copy-btn">Copy</button>
+          </div>
+        </div>
+      </section>
+
+      <div id="floatingHearts" class="floating-hearts"></div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/socket.io-client@4.8.3/dist/socket.io.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
